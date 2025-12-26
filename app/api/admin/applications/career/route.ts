@@ -65,7 +65,7 @@ export async function PUT(request: Request) {
       if (status === 'approved') {
         // Send acceptance DM
         try {
-          await fetch(`${process.env.NEXTAUTH_URL || 'http://localhost:3000'}/api/bot`, {
+          await fetch(`${process.env.NEXTAUTH_URL || 'http://localhost:8000'}/api/bot`, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({
@@ -82,7 +82,7 @@ export async function PUT(request: Request) {
       } else if (status === 'declined') {
         // Send decline DM
         try {
-          await fetch(`${process.env.NEXTAUTH_URL || 'http://localhost:3000'}/api/bot`, {
+          await fetch(`${process.env.NEXTAUTH_URL || 'http://localhost:8000'}/api/bot`, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({

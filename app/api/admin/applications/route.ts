@@ -67,7 +67,7 @@ export async function PUT(request: Request) {
           if (status === 'Interview Requested') {
             // Send interview DM
             try {
-              await fetch(`${process.env.NEXTAUTH_URL || 'http://localhost:3000'}/api/bot`, {
+              await fetch(`${process.env.NEXTAUTH_URL || 'http://localhost:8000'}/api/bot`, {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({
@@ -82,7 +82,7 @@ export async function PUT(request: Request) {
           } else if (status === 'Accepted') {
             // Send acceptance DM
             try {
-              await fetch(`${process.env.NEXTAUTH_URL || 'http://localhost:3000'}/api/bot`, {
+              await fetch(`${process.env.NEXTAUTH_URL || 'http://localhost:8000'}/api/bot`, {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({
@@ -97,7 +97,7 @@ export async function PUT(request: Request) {
             
             // Move interview channel to accepted category
             try {
-              await fetch(`${process.env.NEXTAUTH_URL || 'http://localhost:3000'}/api/bot`, {
+              await fetch(`${process.env.NEXTAUTH_URL || 'http://localhost:8000'}/api/bot`, {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({
@@ -112,7 +112,7 @@ export async function PUT(request: Request) {
           } else if (status === 'Declined') {
             // Send decline DM
             try {
-              await fetch(`${process.env.NEXTAUTH_URL || 'http://localhost:3000'}/api/bot`, {
+              await fetch(`${process.env.NEXTAUTH_URL || 'http://localhost:8000'}/api/bot`, {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({
@@ -127,7 +127,7 @@ export async function PUT(request: Request) {
             
             // Move interview channel to declined category
             try {
-              await fetch(`${process.env.NEXTAUTH_URL || 'http://localhost:3000'}/api/bot`, {
+              await fetch(`${process.env.NEXTAUTH_URL || 'http://localhost:8000'}/api/bot`, {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({

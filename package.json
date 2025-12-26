@@ -2,8 +2,9 @@
   "name": "fakepixel-x-giveaways",
   "version": "1.0.0",
   "private": true,
+  "type": "module",
   "scripts": {
-    "dev": "concurrently \"PORT=3000 next dev\" \"node bot-server.js\"",
+    "dev": "concurrently \"PORT=8000 next dev\" \"node bot-server.js\"",
     "dev:web": "next dev",
     "dev:bot": "node bot-server.js",
     "build": "next build",
